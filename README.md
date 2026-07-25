@@ -1,2 +1,2 @@
-# Python-Basic-Calculator-NO-UI-
-Hello!! This is my first time uploading a project in GitHub :). This is a simple calculator that is taught in my university.
+
+Hello!! Hope you guys appreciate my basic projects in python and others. I believe GitHub is the place where I can showcase my vibe coding projects.
